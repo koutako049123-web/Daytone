@@ -3,3 +3,4 @@
 @media(max-width:720px){main{padding:15px}.columns,.graphs{gap:10px;margin-bottom:12px}.card{padding:14px;border-radius:16px}.head-tools,.clock-group{gap:8px}.head-tools{flex-wrap:wrap;justify-content:flex-end}#clock{font-size:2.1rem}.clock-group{padding-left:9px}.graphs .card{min-height:160px}.alloc{gap:8px}.donut{width:75px}.timeline{gap:8px}nav{gap:5px}.item small{font-size:.72rem}.graphsvg{height:135px}}
 @media(max-width:600px){.columns,.graphs{grid-template-columns:1fr}.clock-group{align-items:flex-start;flex-direction:column;gap:3px}#source{max-width:92%}.head-tools{max-width:54%}.timeline{display:block}.timeline #timeline{margin-top:8px;border:0;padding-left:0}.alloc{justify-content:center}.donut{width:110px}.legend{max-width:200px}nav{justify-content:space-between}nav button{padding:10px 4px;gap:5px;font-size:.79rem}.graphsvg{height:140px}}
 
+#icsStatus{font-size:.72rem;max-width:220px}
